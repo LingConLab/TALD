@@ -32,10 +32,6 @@ The wrong village dialect name Şirvan in the file maize.tsv
 The wrong village dialect name Kapan in the file maize.tsv
 The wrong village dialect name Karabagly in the file maize.tsv
 The wrong village dialect name Syunik in the file maize.tsv
-The wrong village dialect name Tad-Magitl’ in the file names_for_sun_shower.tsv
-The wrong village dialect name Tad-Magitl’ in the file take_hold_catch.tsv
-The wrong village dialect name Gigatl’ in the file take_hold_catch.tsv
-The wrong toplevel dialect name Northern Akhvakh in the file neg_pronouns_nobody.tsv
 spelling of          aj        in adjectives_number.Rmd:133
 spelling of          ar        in adjectives_number.Rmd:133,133
 spelling of          ce        in adjectives_number.Rmd:435
