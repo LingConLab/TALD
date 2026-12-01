@@ -1,23 +1,6 @@
 The BibTeX entry suvorova2024 from take_hold_catch_bib.tsv has the wrong CATEGORY value: thesis
 The BibTeX entry seferbekovkarakhanov2015 from the file names_for_sun_shower_bib.tsv has an empty value in the obligatory field VOLUME
 The BibTeX entry maisak2026 from the file neg_pronouns_nobody_bib.tsv has an empty value in the obligatory field VOLUME
-The wrong bibtexkey          polinskydraft          in the file          adjectives_number.tsv
-The wrong bibtexkey          <empty>          in the file          caritive_adv.tsv
-The wrong bibtexkey          <empty>          in the file          caritive_attr.tsv
-The wrong bibtexkey          Natalya Logvinova, pc          in the file          commemorative.tsv
-The wrong bibtexkey          Salavat Salavatov, pc          in the file          commemorative.tsv
-The wrong bibtexkey          Gulʹfira Bekmuratova, pc          in the file          commemorative.tsv
-The wrong bibtexkey          <empty>          in the file          gender_agreement_in_nps_in_adjectives.tsv
-The wrong bibtexkey          "Ixrek Authier"          in the file          gender_agreement_in_nps_in_adjectives.tsv
-The wrong bibtexkey          <empty>          in the file          hajwan_and_janawar.tsv
-The wrong bibtexkey          obastan          in the file          maize.tsv
-The wrong bibtexkey          p.c. with a speaker          in the file          maize.tsv
-The wrong bibtexkey          Wikiwand          in the file          maize.tsv
-The wrong bibtexkey          Dargwa dictionary project          in the file          maize.tsv
-The wrong bibtexkey          -          in the file          names_for_sun_shower.tsv
-The wrong bibtexkey          creissels?          in the file          optative.tsv
-The wrong bibtexkey          <empty>          in the file          particles.tsv
-The wrong bibtexkey          <empty>          in the file          work.tsv
 The wrong language name          Abadzekh          in the file          maize.tsv
 The wrong language name          Abkhaz          in the file          maize.tsv
 The wrong language name          Kabardian          in the file          maize.tsv
@@ -41,7 +24,6 @@ spelling of          ib        in adjectives_number.Rmd:613
 spelling of          il        in adjectives_number.Rmd:434,438,438
 spelling of          jil        in adjectives_number.Rmd:433
 spelling of          mur        in adjectives_number.Rmd:436,522
-spelling of          chuhwanahw        in adpositions.Rmd:238
 spelling of          depi        in adpositions.Rmd:383
 spelling of          handep        in adpositions.Rmd:56
 spelling of          nd        in adpositions.Rmd:192,382
@@ -158,8 +140,6 @@ spelling of          maj        in gender_agreement_slot.Rmd:148
 spelling of          naj        in gender_agreement_slot.Rmd:148
 spelling of          ni        in gender_agreement_slot.Rmd:51
 spelling of          al        in hajwan_and_janawar.Rmd:10
-spelling of          gyanwar        in hajwan_and_janawar.Rmd:10
-spelling of          حیوان        in hajwan_and_janawar.Rmd:10
 spelling of          al        in imperative_interjections.Rmd:29
 spelling of          beri        in imperative_interjections.Rmd:27
 spelling of          GwA        in imperative_interjections.Rmd:104,113,117
@@ -186,22 +166,16 @@ spelling of          nd        in jussive.Rmd:51
 spelling of          apaq        in maize.Rmd:75
 spelling of          budaj        in maize.Rmd:37
 spelling of          dhurra        in maize.Rmd:45
-spelling of          haǯi        in maize.Rmd:30
-spelling of          haˤǯin        in maize.Rmd:33
 spelling of          milho        in maize.Rmd:16
 spelling of          al        in morning_greetings.Rmd:20
 spelling of          xair        in morning_greetings.Rmd:41,41,49
 spelling of          xajir        in morning_greetings.Rmd:41
-spelling of          behaviour        in names_for_sun_shower.Rmd:65
-spelling of          Jalqan        in names_for_sun_shower.Rmd:143,144
 spelling of          Jaran        in names_for_sun_shower.Rmd:65
-spelling of          adami        in neg_pronouns_nobody.Rmd:81
 spelling of          ara        in neg_pronouns_nobody.Rmd:44
 spelling of          bir        in neg_pronouns_nobody.Rmd:90
 spelling of          birew        in neg_pronouns_nobody.Rmd:90,90
 spelling of          ce        in neg_pronouns_nobody.Rmd:60
 spelling of          da        in neg_pronouns_nobody.Rmd:40,60,79
-spelling of          Georgic        in neg_pronouns_nobody.Rmd:44,71
 spelling of          gi        in neg_pronouns_nobody.Rmd:61
 spelling of          ima        in neg_pronouns_nobody.Rmd:41
 spelling of          ja        in neg_pronouns_nobody.Rmd:41

@@ -5,6 +5,7 @@ Abdurrahman
 Abkhaz
 absolutive
 accompanee
+adami
 adnominal
 adnominally
 adposition
@@ -59,6 +60,7 @@ Babaliyeva
 Bagvalal
 Balkar
 Bancel
+behaviour
 Belyaev
 Bezhta
 bimorphemic
@@ -78,6 +80,7 @@ Chamalal
 Chiara
 Chimakuan
 Chirag
+chuhwanahw
 Chumakina
 circumfix
 circumfixal
@@ -170,6 +173,7 @@ Ganenkov
 Gasanova
 geminate
 gemination
+Georgic
 Gerasmov
 Gid
 Gilles
@@ -183,10 +187,13 @@ grammaticalize
 grammaticalized
 Guaraní
 Gubin
+gyanwar
 hã
 Hagège
 hajwan
 Hajwan
+haǯi
+haˤǯin
 headedness
 heyvān
 Hinuq
@@ -225,6 +232,7 @@ Ivanova
 Iwaidja
 Iwaidjan
 Izmalkova
+Jalqan
 jānvar
 Johanson
 Judeo
@@ -490,6 +498,7 @@ Zilo
 ǯanawar
 جانور
 حيوان
+حیوان
 عَفَا
 عَفْوٌ
 يَعْفُو
